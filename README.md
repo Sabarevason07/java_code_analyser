@@ -107,3 +107,8 @@ public class ArraySum {
     "sortCalls": 0   
   }  
 }   
+
+
+### sample
+
+<img width="1887" height="902" alt="image" src="https://github.com/user-attachments/assets/301187e0-06aa-43c7-9784-8089234950ca" />
